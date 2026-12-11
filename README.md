@@ -27,7 +27,7 @@ Olá! Sou estudante de **Sistemas de Informação** no IFNMG – Campus Januári
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/pame11a/januTour">JanuTour</a></h4>
-      <p>Guia turístico autoguiado de Januária-MG, com rotas, geolocalização e navegação passo a passo.</p>
+      <p>Guia turístico autoguiado de Januária-MG, com rotas, geolocalização e navegação passo a passo. Feito com <a href="https://github.com/pame11a">Pamela</a>.</p>
       <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"> <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo"> <img src="https://img.shields.io/badge/Mapbox-4264FB?style=flat-square&logo=mapbox&logoColor=white" alt="Mapbox">
     </td>
     <td width="50%" valign="top">
