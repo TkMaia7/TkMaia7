@@ -49,10 +49,15 @@ Olá! Sou estudante de **Sistemas de Informação** no IFNMG – Campus Januári
     </td>
   </tr>
   <tr>
-    <td valign="top" colspan="2">
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/TkMaia7/Conversor-App">Conversor-App</a></h4>
       <p>Conversor de moedas.</p>
       <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"> <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo">
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/VictorVinicius2004/trabalhoRSF">Alertas de colisão em galpões</a></h4>
+      <p>Simulador 2D de um galpão onde pedestres e empilhadeiras levam tags sem fio. Mostra se o alerta de colisão chega a tempo mesmo com erro de posição e perda de mensagens. Feito com <a href="https://github.com/VictorVinicius2004">Victor</a>.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
     </td>
   </tr>
 </table>
