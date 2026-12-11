@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340">
+  <rect width="1280" height="340" rx="16" fill="#0d1b2a"/>
+  <g stroke="#1d9e75" stroke-width="2" opacity="0.55">
+    <line x1="800" y1="80" x2="940" y2="170"/>
+    <line x1="940" y1="170" x2="1120" y2="100"/>
+    <line x1="940" y1="170" x2="1040" y2="270"/>
+    <line x1="1120" y1="100" x2="1220" y2="220"/>
+    <line x1="1040" y1="270" x2="1220" y2="220"/>
+    <line x1="800" y1="80" x2="860" y2="260"/>
+    <line x1="860" y1="260" x2="1040" y2="270"/>
+  </g>
+  <g fill="#0d1b2a" stroke="#5dcaa5" stroke-width="3">
+    <circle cx="800" cy="80" r="12"/>
+    <circle cx="940" cy="170" r="16"/>
+    <circle cx="1120" cy="100" r="12"/>
+    <circle cx="1040" cy="270" r="12"/>
+    <circle cx="1220" cy="220" r="12"/>
+    <circle cx="860" cy="260" r="10"/>
+  </g>
+  <rect x="1016" y="126" width="28" height="18" rx="4" fill="#ef9f27"/>
+  <rect x="980" y="210" width="28" height="18" rx="4" fill="#7f77dd"/>
+  <rect x="872" y="116" width="28" height="18" rx="4" fill="#ef9f27"/>
+  <text x="64" y="150" fill="#ffffff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="60" font-weight="600">Thalles Maia</text>
+  <text x="64" y="206" fill="#9fe1cb" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28">Sistemas de Informação · IFNMG Campus Januária</text>
+  <text x="64" y="256" fill="#b3b3b3" font-family="Consolas, Menlo, monospace" font-size="24">redes · web · mobile</text>
+</svg>
